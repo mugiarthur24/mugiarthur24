@@ -1,6 +1,6 @@
 <!-- Header: Purple & Gold wave -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:552583,100:FDB927&height=220&section=header&text=mugiarthur24&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=%F0%9F%8F%80%20Purple%20%26%20Gold%20Developer%20%E2%80%A2%20%2324&descAlignY=58&descSize=18&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:552583,100:FDB927&height=220&section=header&text=mugiarthur24&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=Purple%20and%20Gold%20Developer%20-%2024&descAlignY=58&descSize=18&animation=fadeIn" />
 </p>
 
 <p align="center">
@@ -41,8 +41,8 @@ const player = {
 ### 📊 Season Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mugiarthur24&show_icons=true&bg_color=552583&title_color=FDB927&icon_color=FDB927&text_color=FFFFFF&border_color=FDB927&hide_border=false" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mugiarthur24&layout=compact&bg_color=552583&title_color=FDB927&text_color=FFFFFF&border_color=FDB927" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mugiarthur24&theme=dracula" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mugiarthur24&theme=dracula" />
 </p>
 
 <p align="center">
